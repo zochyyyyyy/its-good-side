@@ -1,0 +1,41 @@
+ITS GOOD SIDE: WHAT IT IS MADE OF
+
+THE PRINT
+  Albrecht Dürer, The Rhinoceros, 1515, woodcut. The Metropolitan Museum of Art, New York, object number 19.73.159,
+  gift of Junius Spencer Morgan, 1919. https://www.metmuseum.org/art/collection/search/356497
+  The museum states: "Public Domain". Its open-access pictures are offered under Creative Commons Zero (CC0).
+  Changed here: the animal is cut out and bent slightly to lie on the body, the paper is made plain, the sheet is shown without its animal.
+
+THE BODY
+  Generated from one picture of that print's lines with TRELLIS.2-4B by Microsoft, MIT licence.
+  https://github.com/microsoft/TRELLIS.2   https://huggingface.co/microsoft/TRELLIS.2-4B
+  Run with trellis.cpp v0.8.1 (MIT licence), seed 42, on Google Colab, 23 December 2026.
+  Built with DINOv3 (Meta, DINOv3 License), which TRELLIS.2 uses inside. No program and no weights of a generator are part of this page.
+  Changed here by scripts: the inner skin removed, fewer triangles, turned and scaled to the print, the far legs about 4 cm longer
+  (of an animal 2.75 m long), bones added. The generator's own colours are not used.
+
+CODE
+  Written with Claude, an AI coding agent. The sounds are made by that code while you listen.
+  The page uses Three.js:
+
+  The MIT License
+  
+  Copyright © 2010-2026 three.js authors
+  
+  Permission is hereby granted, free of charge, to any person obtaining a copy
+  of this software and associated documentation files (the "Software"), to deal
+  in the Software without restriction, including without limitation the rights
+  to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+  copies of the Software, and to permit persons to whom the Software is
+  furnished to do so, subject to the following conditions:
+  
+  The above copyright notice and this permission notice shall be included in
+  all copies or substantial portions of the Software.
+  
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+  FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+  AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+  LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+  OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+  THE SOFTWARE.
