@@ -4,7 +4,8 @@ THE PRINT
   Albrecht Dürer, The Rhinoceros, 1515, woodcut. The Metropolitan Museum of Art, New York, object number 19.73.159,
   gift of Junius Spencer Morgan, 1919. https://www.metmuseum.org/art/collection/search/356497
   The museum states: "Public Domain". Its open-access pictures are offered under Creative Commons Zero (CC0).
-  Changed here: the animal is cut out and bent slightly to lie on the body, the paper is made plain, the sheet is shown without its animal.
+  Changed here: the animal is cut out and bent slightly to lie on the body, the paper is made plain. The sheet is shown
+  without its animal at first, and whole at the end, in grey and with more contrast.
 
 THE BODY
   Generated from one picture of that print's lines with TRELLIS.2-4B by Microsoft, MIT licence.
