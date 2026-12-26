@@ -8,12 +8,11 @@ THE PRINT
   without its animal at first, and whole at the end, in grey and with more contrast.
 
 THE BODY
-  Generated from one picture of that print's lines with TRELLIS.2-4B by Microsoft, MIT licence.
-  https://github.com/microsoft/TRELLIS.2   https://huggingface.co/microsoft/TRELLIS.2-4B
-  Run with trellis.cpp v0.8.1 (MIT licence), seed 42, on Google Colab, 23 December 2026.
-  Built with DINOv3 (Meta, DINOv3 License), which TRELLIS.2 uses inside. No program and no weights of a generator are part of this page.
-  Changed here by scripts: the inner skin removed, fewer triangles, turned and scaled to the print, the far legs about 4 cm longer
-  (of an animal 2.75 m long), bones added. The generator's own colours are not used.
+  Model created with Meshy (Meshy 6 Lite, Image to 3D) from one picture of that print's lines, 25 December 2026. https://www.meshy.ai
+  Licence: Creative Commons Attribution 4.0 International, CC BY 4.0. https://creativecommons.org/licenses/by/4.0/
+  Changed by us, with scripts: fewer triangles (157,586 to 60,000), turned and scaled to the print, the far legs about 6 and 8 cm longer
+  (of an animal 2.75 m long), bones added. Two small knobs on the head, one on each side, that the print does not
+  have were smoothed away by hand, and the edges of a flat strip on its forehead were rounded. The generator gave no colours, and none are used.
 
 CODE
   Written with Claude, an AI coding agent. The sounds are made by that code while you listen.
